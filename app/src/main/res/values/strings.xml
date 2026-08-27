@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مهامي</string>
+    <string name="add_task">إضافة مهمة</string>
+    <string name="task_hint">اكتب المهمة هنا…</string>
+    <string name="add">إضافة</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+    <string name="delete_task">حذف المهمة</string>
+    <string name="delete_confirm">هل تريد حذف \"%1$s\"؟</string>
+    <string name="error_empty">اكتب نص المهمة أولاً</string>
+    <string name="empty_list">لا توجد مهام بعد ✅\nاضغط زر + لإضافة أول مهمة</string>
+    <string name="counter">تم إنجاز %1$d من %2$d</string>
+</resources>
